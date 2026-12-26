@@ -1,0 +1,6 @@
+{
+  "name": "SheetBridge",
+  "description": "Connect, test, preview, and configure Google Apps Script webhooks for Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
